@@ -1,0 +1,14 @@
+{
+  "name": "sali-flutter-skills",
+  "version": "1.0.0",
+  "description": "Custom Flutter Agent Skills adapted for t_ilim architecture",
+  "author": {
+    "name": "Flutter Team"
+  },
+  "license": "BSD-3-Clause",
+  "keywords": [
+    "flutter",
+    "dart",
+    "skills"
+  ]
+}
