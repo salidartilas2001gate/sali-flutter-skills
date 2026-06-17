@@ -55,3 +55,4 @@ If you created `ShopRepository`, you MUST:
 - Never use `MultiProvider` for injecting repositories globally. Always use `DependenciesScope.of(context).repositoryName`.
 - Never hardcode Colors or TextStyles. Always use `AppTheme` from `lib/ui/core/theme/app_theme.dart`.
 - Run commands using `fvm flutter` and `fvm dart` exclusively.
+- **Always extract UI components into separate Stateless/Stateful widgets.** Never create functions or methods that return a `Widget` (e.g. `Widget _buildHeader()`).
